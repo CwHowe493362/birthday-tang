@@ -424,7 +424,7 @@ function fillTexts(){
   ['introName','wishName','letterName'].forEach(id=>document.getElementById(id).textContent=CFG.name);
   document.getElementById('wishBody').textContent=CFG.wish;
   document.getElementById('wishSign').textContent='—— '+CFG.sign;
-  document.getElementById('letterSign').innerHTML='From '+CFG.sign+'<br>'+new Date().toISOString().slice(0,10).replace(/-/g,'.');
+  document.getElementById('letterSign').innerHTML='From '+CFG.sign+'<br>'+'2026.12.22';
 }
 fillTexts();
 
